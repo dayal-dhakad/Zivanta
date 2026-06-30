@@ -37,7 +37,7 @@ export function CursorGlow() {
   return (
     <motion.div
       aria-hidden="true"
-      className="pointer-events-none fixed z-[70] hidden h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(212,175,55,0.18),rgba(200,135,43,0.08)_35%,transparent_68%)] blur-2xl md:block"
+      className="pointer-events-none fixed z-[70] hidden h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(212,175,55,0.12),rgba(125,31,45,0.045)_35%,transparent_68%)] blur-2xl md:block"
       style={{ x: springX, y: springY }}
     />
   );

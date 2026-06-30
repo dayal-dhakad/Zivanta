@@ -20,7 +20,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Zivanta | Tradition in Every Sip",
   description:
-    "Experience India's naturally fermented traditional beverage crafted using authentic recipes and timeless preparation methods.",
+    "India's naturally fermented probiotic drink, inspired by generations of recipes and crafted for modern rituals.",
+  keywords: ["Zivanta", "kanji", "probiotic drink", "fermented beverage", "Indian wellness"],
   alternates: {
     canonical: "/"
   },
@@ -31,13 +32,13 @@ export const metadata: Metadata = {
     siteName: "Zivanta",
     title: "Zivanta | Tradition in Every Sip",
     description:
-      "Experience India's naturally fermented traditional beverage crafted using authentic recipes and timeless preparation methods.",
+      "Naturally fermented. Traditionally crafted. Made for the modern Indian table.",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Zivanta naturally fermented beverage bottle on a dark luxury background"
+        alt: "Zivanta — Tradition in Every Sip"
       }
     ]
   },
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Zivanta | Tradition in Every Sip",
     description:
-      "Experience India's naturally fermented traditional beverage crafted using authentic recipes and timeless preparation methods.",
+      "Naturally fermented. Traditionally crafted.",
     images: ["/opengraph-image"]
   },
   icons: {
@@ -66,8 +67,8 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B0B0B",
-  colorScheme: "dark",
+  themeColor: "#F9F7F2",
+  colorScheme: "light",
   width: "device-width",
   initialScale: 1
 };

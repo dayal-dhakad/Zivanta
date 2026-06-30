@@ -1,15 +1,16 @@
 import { CTASection } from "@/components/CTASection";
 import { CursorGlow } from "@/components/CursorGlow";
+import { EditorialStory } from "@/components/EditorialStory";
 import { Features } from "@/components/Features";
 import { Footer } from "@/components/Footer";
-import { Hero } from "@/components/Hero";
+import { HeroLight } from "@/components/HeroLight";
 import { Loader } from "@/components/Loader";
 import { Navbar } from "@/components/Navbar";
+import { ProductShowcase } from "@/components/ProductShowcase";
+import { Rituals } from "@/components/Rituals";
 import { ScrollIndicator } from "@/components/ScrollIndicator";
 import { SmoothScroll } from "@/components/SmoothScroll";
-import { StorySection } from "@/components/StorySection";
 import { Timeline } from "@/components/Timeline";
-import { WhatIsZivanta } from "@/components/WhatIsZivanta";
 
 const structuredData = [
   {
@@ -34,7 +35,7 @@ const structuredData = [
       name: "The Kanji Company"
     },
     category: "Beverage",
-    image: "https://zivanta.in/images/zivanta-bottle-transparent.png",
+    image: "https://zivanta.in/images/zivanta-kanji.png",
     description:
       "Experience India's naturally fermented traditional beverage crafted using authentic recipes and timeless preparation methods."
   }
@@ -48,11 +49,12 @@ export default function Home() {
       <ScrollIndicator />
       <Navbar />
       <main>
-        <Hero />
-        <StorySection />
-        <WhatIsZivanta />
+        <HeroLight />
+        <Rituals />
+        <EditorialStory />
         <Features />
         <Timeline />
+        <ProductShowcase />
         <CTASection />
       </main>
       <Footer />

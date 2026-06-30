@@ -49,10 +49,10 @@ export function MagneticButton({
       onMouseLeave={reset}
       onBlur={reset}
       className={cn(
-        "shine inline-flex min-h-12 items-center justify-center gap-3 whitespace-nowrap rounded-full px-6 py-3 text-sm font-medium transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold",
+        "shine inline-flex min-h-12 items-center justify-center gap-3 whitespace-nowrap rounded-full px-6 py-3 text-sm font-medium transition duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-burgundy",
         variant === "primary"
-          ? "bg-cream text-carbon shadow-gold hover:bg-white"
-          : "border border-cream/20 bg-white/[0.04] text-cream backdrop-blur-md hover:border-gold/60 hover:bg-white/[0.08]",
+          ? "bg-burgundy text-white shadow-[0_18px_44px_rgba(125,31,45,0.2)] hover:bg-[#671824]"
+          : "border border-ink/15 bg-white/45 text-ink backdrop-blur-md hover:border-burgundy/40 hover:bg-white/75",
         className
       )}
     >

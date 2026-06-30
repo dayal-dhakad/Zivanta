@@ -34,6 +34,9 @@ chrome-cdp.err.log
 /artifacts
 /.chrome-profile*
 
+# generated image intermediates
+/public/images/*-chroma.png
+
 # OS and editor files
 .DS_Store
 Thumbs.db

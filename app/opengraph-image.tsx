@@ -18,8 +18,8 @@ export default function Image() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          background: "#0B0B0B",
-          color: "#F7F4EC",
+          background: "#F9F7F2",
+          color: "#2A1F1B",
           position: "relative",
           overflow: "hidden",
           fontFamily: "serif"
@@ -30,7 +30,7 @@ export default function Image() {
             position: "absolute",
             inset: 0,
             background:
-              "linear-gradient(135deg, rgba(200,135,43,.28), transparent 35%), linear-gradient(315deg, rgba(89,107,45,.22), transparent 42%)"
+              "linear-gradient(135deg, rgba(212,175,55,.22), transparent 35%), linear-gradient(315deg, rgba(125,31,45,.12), transparent 42%)"
           }}
         />
         <div
@@ -43,9 +43,9 @@ export default function Image() {
             textAlign: "center"
           }}
         >
-          <div style={{ fontSize: 26, letterSpacing: 6, color: "#D4AF37" }}>ZIVANTA</div>
+          <div style={{ fontSize: 26, letterSpacing: 6, color: "#7D1F2D" }}>ZIVANTA</div>
           <div style={{ fontSize: 96, lineHeight: 1, maxWidth: 920 }}>Tradition in Every Sip</div>
-          <div style={{ fontSize: 30, color: "#C5C5C5", maxWidth: 780 }}>
+          <div style={{ fontSize: 30, color: "#6E625B", maxWidth: 780 }}>
             Naturally Fermented. Traditionally Crafted.
           </div>
         </div>
